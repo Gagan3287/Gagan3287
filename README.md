@@ -43,7 +43,7 @@ class Developer:
     def __init__(self):
         self.name      = "Vengala Gagan Chandra Tej"
         self.username  = "Gagan3287"
-        self.role      = "AI/ML & Full Stack Developer"
+        self.role      = "Full Stack Developer"
         self.education = "B.Tech CSE (AI & ML) @ SR University, Warangal"
         self.location  = "Warangal, Telangana, India"
         self.portfolio = "https://vengala-gagan.vercel.app"
